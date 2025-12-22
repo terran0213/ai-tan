@@ -57,7 +57,7 @@ dev = [
   "wheel",
   "build",
   "Sphinx==5.3.0",
-  "furo==2025.9.25",
+  "furo==2025.12.19",
   "myst-parser==1.0.0",
   "sphinx-copybutton==0.5.2",
   "sphinx-autobuild==2024.10.3",
